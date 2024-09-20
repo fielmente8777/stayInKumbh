@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url("https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .no-spinner::-webkit-outer-spin-button,
+  .no-spinner::-webkit-inner-spin-button {
+    @apply appearance-none;
+    margin: 0;
+  }
+
+  .no-spinner {
+    @apply appearance-none;
+  }
+  .font-prompt {
+    font-family: "Prompt", system-ui;
+  }
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 0.5rem;
+}
+::-webkit-scrollbar-track {
+  background-color: rgba(115, 82, 64, 0.6);
+  margin-block: 0.3rem;
+  border-radius: 1rem;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #121212;
+  border-radius: 1rem;
+}
+
+.max-Width {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0;
+  width: 100%;
+  @media screen and (max-width: 768px) {
+    padding: 0 1.5rem;
+  }
+  @media screen and (max-width: 480px) {
+    padding: 0 1.65rem;
+  }
+}
+
+
+.pagination,
+.pagination__facilities {
+  .swiper-pagination-bullet {
+    background-color: #73524030;
+    width: 0.5rem;
+    height: 0.5rem;
+    opacity: 1;
+    border-radius: 50%;
+  }
+
+  .swiper-pagination-bullet-active {
+    background-color: #735240;
+    width: 1rem;
+    height: 0.5rem;
+    border-radius: 0.5rem;
+  }
+}
+
+.img_hover {
+  transition: 0.7s ease-in-out;
+  // box-shadow: none;
+  &:hover {
+    transform: scale(0.98);
+    // transition: 0.7s ease-in-out;
+    box-shadow: 10px 10px rgb(194, 192, 192);
+  }
+}
+
+.accommodation {
+  .swiper-button-prev,
+  .swiper-button-next {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #735240; /* Semi-transparent background */
+    color: #121212; /* Default icon color */
+    border-radius: 50%; /* Make the buttons circular */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    &:hover {
+      background-color: #121212; /* Darker on hover */
+      color: #735240;
+    }
+
+    &::after {
+      font-weight: 900;
+      font-size: 1rem;
+    }
+    @media screen and (max-width: 768px) {
+      width: 1.9rem;
+      height: 1.9rem;
+
+      &::after {
+        font-size: 0.8rem;
+      }
+    }
+  }
+}
+.btn-position {
+  .swiper-button-next {
+    right: 1rem;
+    top: 42%;
+    transform: translateY(-50%);
+  }
+
+  .swiper-button-prev {
+    left: 1rem;
+    top: 42%;
+    transform: translateY(-50%);
+  }
+}

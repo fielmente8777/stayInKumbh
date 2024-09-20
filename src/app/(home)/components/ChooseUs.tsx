@@ -1,0 +1,22 @@
+import { Card, CommonSection } from "@/components";
+import { MelaPackagesDataProps } from "@/types/type";
+
+const ChooseUs: React.FC<MelaPackagesDataProps> = ({
+  items,
+  title,
+  span,
+  strong,
+  bold,
+}) => {
+  return (
+    <CommonSection title={title} span={span} strong={strong} bold={bold} container={false} containerClassName="max-w-5xl max-md:px-5 mx-auto">
+      <div className="mt-8 lg:grid grid-cols-3 gap-5">
+        {items?.map((item, index) => (
+          <Card border={false} center key={index} {...item} />
+        ))}
+      </div>
+    </CommonSection>
+  );
+};
+
+export default ChooseUs;
