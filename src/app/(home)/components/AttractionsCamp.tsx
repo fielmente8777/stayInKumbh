@@ -23,17 +23,17 @@ const AttractionsCamp: React.FC<MelaPackagesDataProps> = ({
       label={link?.linkText}
       strong={strong}
       container={false}
-      containerClassName="bg-gray-primary py-7 mt-5"
+      containerClassName="max-w-5xl mx-auto py-7 mt-5"
     >
       <Container>
         <SliderSwip
           data={items}
           modules={[Pagination, Autoplay]}
-          autoplay={{
-            delay: 4000,
-            disableOnInteraction: false,
-          }}
-          loop={true}
+          // autoplay={{
+          //   delay: 4000,
+          //   disableOnInteraction: false,
+          // }}
+          // loop={true}
           speed={1000}
           pagination={{
             clickable: true,
@@ -43,13 +43,13 @@ const AttractionsCamp: React.FC<MelaPackagesDataProps> = ({
           spaceBetween={10}
           breakpoints={{
             768: {
-              slidesPerView: 4,
-              spaceBetween: 10,
+              slidesPerView: 2,
+              spaceBetween: 15,
             },
           }}
           classNameSwiper="mySwiper"
         >
-          {(item) => <Card {...item} aspect={"4/3.9"} />}
+          {(item) => <Card {...item} border={false} />}
         </SliderSwip>
       </Container>
     </CommonSection>

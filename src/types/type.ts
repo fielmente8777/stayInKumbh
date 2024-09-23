@@ -9,6 +9,8 @@ export interface Link {
 export interface BannerProps {
     src: string | StaticImageData;
     alt?: string;
+    title?: string;
+    description?: string;
 }
 
 export interface SectionHeadingProps {
@@ -17,7 +19,7 @@ export interface SectionHeadingProps {
     span?: string;
     bold?: string;
     description?: string;
-    headingClassName?:string;
+    headingClassName?: string;
 }
 
 export interface CommonSectionProps {
@@ -29,7 +31,7 @@ export interface CommonSectionProps {
     span?: string;
     bold?: string;
     containerClassName?: string;
-    container?:boolean;
+    container?: boolean;
 }
 
 export interface TwoColCardprops {
@@ -105,7 +107,7 @@ export interface CardProps {
     center?: boolean;
     border?: boolean;
     centerTitle?: string;
-    aspect?: number;
+    aspect?: string;
     setOpen?: React.Dispatch<React.SetStateAction<boolean>>;
     setData?: React.Dispatch<React.SetStateAction<MelaPackagesDataProps['items'][number] | null>>;
     setSrc?: React.Dispatch<React.SetStateAction<string | null>>;

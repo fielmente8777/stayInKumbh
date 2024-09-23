@@ -10,6 +10,7 @@ import {
 } from "./components";
 import {
   AttractionsCampData,
+  BannerData,
   cardData,
   ChooseUsData,
   Facilites,
@@ -20,12 +21,12 @@ export default function Home() {
   return (
     <main>
       {/* <PopupForm /> */}
-      <Banner src={"/images/banner_img2.webp"} alt={"Banner-img"} />
+      <Banner data={BannerData} />
       <KumbhMela {...cardData} />
       <ChooseUs {...ChooseUsData} />
       <AttractionsCamp {...AttractionsCampData} />
       <MelaAccommodation {...MelaAccommodationData} />
-      <Facilities {...Facilites} />
+      {/* <Facilities {...Facilites} /> */}
       <Location src={""} title="Our" bold="Location" />
       <CallUs />
     </main>

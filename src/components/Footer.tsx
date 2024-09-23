@@ -14,8 +14,8 @@ const Footer = () => {
       {pathname !== "/thank-you/" && (
         <footer className="lg:pt-10 bg-blue-primary/35 pt-3">
           <Container>
-            <div className="grid lg:grid-cols-3 grid-cols-1 gap-6 py-5">
-              <div className="flex   items-center justify-center w-full">
+            <div className="grid lg:grid-cols-3 grid-cols-1 gap-6 pb-5">
+              <div className="flex   items-start justify-start w-full">
                 <div className="aspect-[4/4] relative w-full max-w-40">
                   <Image src={Logo} alt="logo" fill className="object-cover" />
                 </div>

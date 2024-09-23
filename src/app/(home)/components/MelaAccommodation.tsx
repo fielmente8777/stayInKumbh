@@ -26,8 +26,8 @@ const MelaAccommodation: React.FC<MelaPackagesDataProps> = ({
       strong={strong}
       span={span}
       bold={bold}
-      container={false}
-      containerClassName="max-w-5xl max-md:px-5 mx-auto"
+      container
+      // containerClassName="max-w-5xl max-md:px-5 mx-auto"
     >
       <SliderSwip
         data={items}
@@ -45,17 +45,17 @@ const MelaAccommodation: React.FC<MelaPackagesDataProps> = ({
         // loop={true}
         speed={900}
         spaceBetween={10}
-        className="mySwiper"
         breakpoints={{
           768: {
-            slidesPerView: 3,
+            slidesPerView: 4,
             spaceBetween: 15,
           },
         }}
-        classNameSwiper="mySwiper mt-8 accommodation btn-position"
+        classNameSwiper="mySwiper mt-8 accommodation"
       >
-        {(item) => <Card data={item.data} image={item.image} center border={false} />}
+        {(item) => <Card data={item.data} image={item.image} center border={false} aspect={"lg:aspect-[4/6]"} />}
       </SliderSwip>
+      <div className="pagination_accommodation pagination flex items-center mt-7 justify-center gap-2"></div>
     </CommonSection>
   );
 };

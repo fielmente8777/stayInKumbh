@@ -20,11 +20,29 @@ import {
   YoutubeIcon,
 } from "@/icons/icons";
 import {
+  BannerProps,
   ContactUsProps,
   FeaturedPressReleasesType,
   MelaPackagesDataProps,
   TwoColCardprops,
 } from "@/types/type";
+
+export const BannerData: BannerProps[] = [
+  {
+    src: "./images/bathing-banner.png",
+    title:
+      "For the first time ever, experience such low prices for Khumb Mela!",
+    description:
+      "Don’t miss out on this incredible opportunity to save big while embracing the spirit of Khumb Mela!",
+  },
+  {
+    src: "./images/bathing-banner.png",
+    title:
+      "For the first time ever, experience such low prices for Khumb Mela!",
+    description:
+      "Don’t miss out on this incredible opportunity to save big while embracing the spirit of Khumb Mela!",
+  },
+];
 
 export const MelaImportantData: MelaPackagesDataProps = {
   title: "Prayagraj Kumbh Mela Important Dates",
@@ -103,9 +121,9 @@ export const cardData: TwoColCardprops = {
   title: "About",
   strong: "Kumbh Mela",
   description:
-    "Kumbh Mela observes that the world’s largest peaceful congregation is held at some of the most significant spots of Hinduism’s history. Haridwar (River Ganga), Prayag (Triveni Sangam of Ganga, Yamuna, and Saraswati), Ujjain (River Kshipra) and Nasik (River Godavari) are the Kumbh Mela destinations which are believed to be at the blessed ambrosial lime these days. These spots are in prominence due to the Kumbha legend which says that lord Vishnu once carried a pot of holy nectar which came out of ‘samudra manthan’, for which the god and the demons had churned the milky ocean. As Kumbh in Sanskrit is whence we have a pitcher, the nectar spilled from that pitcher was called ‘amrita’ ie, the nectar of immortality. Few drops later, the immortal nectar got spilled in a quarrel. The places where these few drops splashed now are the places of pilgrim which see the Kumbh Mela.",
+    "“Kumbh Mela is the world’s largest peaceful congregation, held at four sacred locations central to Hinduism’s history: Haridwar (on the River Ganga), Prayag (the Triveni Sangam of Ganga, Yamuna, and Saraswati), Ujjain (on the River Kshipra), and Nasik (on the River Godavari). These locations are significant due to the ancient legend of Kumbh, which tells of Lord Vishnu carrying a pot of holy nectar ('amrita') that emerged from the 'samudra manthan'—the churning of the ocean by gods and demons. The nectar, believed to grant immortality, spilled in four places during a celestial struggle, making them the sacred sites for the Kumbh Mela.",
   description2:
-    "Experience holy dips in the holy triveni sangam of the ganges, yamuna, and the legendary saraswati, holy rivers, coupled with a cultural fiesta diffused throughout, making it a one of its kind, a spectacle for the world to see as divinity graces the holy city of ‘prayagraj’.",
+    "Pilgrims gather to take holy dips in these rivers, especially at the Triveni Sangam in Prayagraj, where the Ganges, Yamuna, and the mythical Saraswati converge. Along with the spiritual significance, Kumbh Mela offers a rich cultural celebration, creating a unique spectacle of faith and divinity that captivates the world.”",
   linkText: "Book now",
   href: "/",
 };
@@ -194,135 +212,201 @@ export const MelaAccommodationData: MelaPackagesDataProps = {
   strong: "Accommodation",
   items: [
     {
-      data: {
-        title: "Deluxe Tents",
-        // description:
-        //   "This tent service has a space of approximately 350 square feet. If you want to avoid chaos and have fewer people with you, this tent type can offer you comfort and convenience, providing enough space to enjoy your camping experience effortlessly.",
-        // popup: [
-        //   {
-        //     src: "/images/1 (1).png",
-        //   },
-        //   {
-        //     src: "/images/Deluxe-Tents2.png",
-        //   },
-        //   {
-        //     src: "/images/Deluxe-Tents3.png",
-        //   },
-        //   {
-        //     src: "/images/Deluxe-Tents4.png",
-        //   },
-        //   {
-        //     src: "/images/Deluxe-Tents5.png",
-        //   },
-        //   {
-        //     src: "/images/Deluxe-Tents6.png",
-        //   },
-        // ],
-        // subDescription:
-        //   "These tents feature two comfortable single-beds, tasteful decor, and essential amenities to ensure a pleasant stay.",
-      },
+      // data: {
+      //   title: "Deluxe Tents",
+      //   description:
+      //     "This tent service has a space of approximately 350 square feet. If you want to avoid chaos and have fewer people with you, this tent type can offer you comfort and convenience, providing enough space to enjoy your camping experience effortlessly.",
+      //   popup: [
+      //     {
+      //       src: "/images/1 (1).png",
+      //     },
+      //     {
+      //       src: "/images/Deluxe-Tents2.png",
+      //     },
+      //     {
+      //       src: "/images/Deluxe-Tents3.png",
+      //     },
+      //     {
+      //       src: "/images/Deluxe-Tents4.png",
+      //     },
+      //     {
+      //       src: "/images/Deluxe-Tents5.png",
+      //     },
+      //     {
+      //       src: "/images/Deluxe-Tents6.png",
+      //     },
+      //   ],
+      //   subDescription:
+      //     "These tents feature two comfortable single-beds, tasteful decor, and essential amenities to ensure a pleasant stay.",
+      // },
       image: {
-        src: "/images/1 (1).png",
-        alt: "ganga arti",
+        src: "/images/tent1.png",
+        alt: "tent",
       },
     },
     {
-      data: {
-        title: "Premium Tents",
-        // description:
-        //   "Jumping to some extra added amenities. In this tent type, you level up your comfort. Here you can enjoy our expensive living in the tent. It is approximately 500 square feet, so it has more space to add leisure and relaxation items.",
-        // popup: [
-        //   {
-        //     src: "/images/2 (1).png",
-        //   },
-        //   {
-        //     src: "/images/Premium2.png",
-        //   },
-        //   {
-        //     src: "/images/Premium3.png",
-        //   },
-        //   {
-        //     src: "/images/Premium4.png",
-        //   },
-        //   {
-        //     src: "/images/Premium5.png",
-        //   },
-        //   {
-        //     src: "/images/Premium6.png",
-        //   },
-        // ],
-        // subDescription:
-        //   "These tents feature a comfortable queen-size bed, a seating area and modern amenities including attached washrooms, room heaters.",
-      },
+      // data: {
+      //   title: "Premium Tents",
+      //   description:
+      //     "Jumping to some extra added amenities. In this tent type, you level up your comfort. Here you can enjoy our expensive living in the tent. It is approximately 500 square feet, so it has more space to add leisure and relaxation items.",
+      //   popup: [
+      //     {
+      //       src: "/images/2 (1).png",
+      //     },
+      //     {
+      //       src: "/images/Premium2.png",
+      //     },
+      //     {
+      //       src: "/images/Premium3.png",
+      //     },
+      //     {
+      //       src: "/images/Premium4.png",
+      //     },
+      //     {
+      //       src: "/images/Premium5.png",
+      //     },
+      //     {
+      //       src: "/images/Premium6.png",
+      //     },
+      //   ],
+      //   subDescription:
+      //     "These tents feature a comfortable queen-size bed, a seating area and modern amenities including attached washrooms, room heaters.",
+      // },
       image: {
-        src: "/images/2 (1).png",
-        alt: "significance",
+        src: "/images/tent2.png",
+        alt: "tent",
       },
     },
     {
-      data: {
-        title: "Luxury Tents",
-        // description:
-        //   "This is the advanced level of luxury tent where you can indulge in ultimate comfort with our luxury camps, offering opulent accommodations spanning an area of approximately 700 sq. ft to ensure a mesmerizing & lavish camping experience for you.",
-        // popup: [
-        //   {
-        //     src: "/images/3 (1).png",
-        //   },
-        //   {
-        //     src: "/images/Luxury2.png",
-        //   },
-        //   {
-        //     src: "/images/Luxury3.png",
-        //   },
-        //   {
-        //     src: "/images/Luxury4.png",
-        //   },
-        //   {
-        //     src: "/images/Luxury5.png",
-        //   },
-        //   {
-        //     src: "/images/Luxury6.png",
-        //   },
-        // ],
-        // subDescription:
-        //   "These tents have a plush king-size bed, a dedicated lounge area with a sofa set, express check in and check out, heated blankets and more modern amenities seamlessly integrated into every corner.",
-      },
+      // data: {
+      //   title: "Luxury Tents",
+      //   description:
+      //     "This is the advanced level of luxury tent where you can indulge in ultimate comfort with our luxury camps, offering opulent accommodations spanning an area of approximately 700 sq. ft to ensure a mesmerizing & lavish camping experience for you.",
+      //   popup: [
+      //     {
+      //       src: "/images/3 (1).png",
+      //     },
+      //     {
+      //       src: "/images/Luxury2.png",
+      //     },
+      //     {
+      //       src: "/images/Luxury3.png",
+      //     },
+      //     {
+      //       src: "/images/Luxury4.png",
+      //     },
+      //     {
+      //       src: "/images/Luxury5.png",
+      //     },
+      //     {
+      //       src: "/images/Luxury6.png",
+      //     },
+      //   ],
+      //   subDescription:
+      //     "These tents have a plush king-size bed, a dedicated lounge area with a sofa set, express check in and check out, heated blankets and more modern amenities seamlessly integrated into every corner.",
+      // },
       image: {
-        src: "/images/3 (1).png",
-        alt: "significance",
+        src: "/images/tent3.png",
+        alt: "tent",
       },
     },
     {
-      data: {
-        title: "Suite Tents",
-        // description:
-        //   "If you want to witness this Maha Kumbh Mela in Prayagraj and experience all the amenities like a TV unit, air conditioner, and room heater, then this camp is for you. It’s perfect for families with twin bedrooms, a drawing room, a changing room, and a washroom.",
-        // popup: [
-        //   {
-        //     src: "/images/suit1.png",
-        //   },
-        //   {
-        //     src: "/images/4.png",
-        //   },
-        //   {
-        //     src: "/images/suit3.png",
-        //   },
-        //   {
-        //     src: "/images/suit4.png",
-        //   },
-        //   {
-        //     src: "/images/suit5.png",
-        //   },
-        //   {
-        //     src: "/images/suit6.png",
-        //   },
-        // ],
-        // subDescription:
-        //   "Each suite features a king-size bed, spacious living areas adorned with exquisite furnishings, panoramic views of the Mela's vibrant ambiance, luxurious en-suite bathrooms, personalized butler service, and bespoke dining experiences curated to your preferences.",
-      },
+      // data: {
+      //   title: "Suite Tents",
+      //   description:
+      //     "If you want to witness this Maha Kumbh Mela in Prayagraj and experience all the amenities like a TV unit, air conditioner, and room heater, then this camp is for you. It’s perfect for families with twin bedrooms, a drawing room, a changing room, and a washroom.",
+      //   popup: [
+      //     {
+      //       src: "/images/suit1.png",
+      //     },
+      //     {
+      //       src: "/images/4.png",
+      //     },
+      //     {
+      //       src: "/images/suit3.png",
+      //     },
+      //     {
+      //       src: "/images/suit4.png",
+      //     },
+      //     {
+      //       src: "/images/suit5.png",
+      //     },
+      //     {
+      //       src: "/images/suit6.png",
+      //     },
+      //   ],
+      //   subDescription:
+      //     "Each suite features a king-size bed, spacious living areas adorned with exquisite furnishings, panoramic views of the Mela's vibrant ambiance, luxurious en-suite bathrooms, personalized butler service, and bespoke dining experiences curated to your preferences.",
+      // },
       image: {
-        src: "/images/4.png",
-        alt: "significance",
+        src: "/images/tent4.png",
+        alt: "tent",
+      },
+    },
+    {
+      // data: {
+      //   title: "Luxury Tents",
+      //   description:
+      //     "This is the advanced level of luxury tent where you can indulge in ultimate comfort with our luxury camps, offering opulent accommodations spanning an area of approximately 700 sq. ft to ensure a mesmerizing & lavish camping experience for you.",
+      //   popup: [
+      //     {
+      //       src: "/images/3 (1).png",
+      //     },
+      //     {
+      //       src: "/images/Luxury2.png",
+      //     },
+      //     {
+      //       src: "/images/Luxury3.png",
+      //     },
+      //     {
+      //       src: "/images/Luxury4.png",
+      //     },
+      //     {
+      //       src: "/images/Luxury5.png",
+      //     },
+      //     {
+      //       src: "/images/Luxury6.png",
+      //     },
+      //   ],
+      //   subDescription:
+      //     "These tents have a plush king-size bed, a dedicated lounge area with a sofa set, express check in and check out, heated blankets and more modern amenities seamlessly integrated into every corner.",
+      // },
+      image: {
+        src: "/images/tent3.png",
+        alt: "tent",
+      },
+    },
+    {
+      // data: {
+      //   title: "Suite Tents",
+      //   description:
+      //     "If you want to witness this Maha Kumbh Mela in Prayagraj and experience all the amenities like a TV unit, air conditioner, and room heater, then this camp is for you. It’s perfect for families with twin bedrooms, a drawing room, a changing room, and a washroom.",
+      //   popup: [
+      //     {
+      //       src: "/images/suit1.png",
+      //     },
+      //     {
+      //       src: "/images/4.png",
+      //     },
+      //     {
+      //       src: "/images/suit3.png",
+      //     },
+      //     {
+      //       src: "/images/suit4.png",
+      //     },
+      //     {
+      //       src: "/images/suit5.png",
+      //     },
+      //     {
+      //       src: "/images/suit6.png",
+      //     },
+      //   ],
+      //   subDescription:
+      //     "Each suite features a king-size bed, spacious living areas adorned with exquisite furnishings, panoramic views of the Mela's vibrant ambiance, luxurious en-suite bathrooms, personalized butler service, and bespoke dining experiences curated to your preferences.",
+      // },
+      image: {
+        src: "/images/tent4.png",
+        alt: "tent",
       },
     },
   ],
@@ -414,52 +498,17 @@ export const AttractionsCampData: MelaPackagesDataProps = {
   items: [
     {
       image: {
-        src: "/images/1 (2).png",
-        alt: "Akbar Fort, Allahabad",
+        src: "/images/1.png",
+        alt: "2 Nights Kumbh Mela Package",
       },
-      centerTitle: "Akbar Fort, Allahabad",
+      centerTitle: "2 Nights Kumbh Mela Package",
     },
     {
       image: {
-        src: "/images/2 (2).png",
-        alt: "Chandrashekhar Azad Park",
+        src: "/images/3.png",
+        alt: "3 Nights Kumbh Mela Package",
       },
-      centerTitle: "Chandrashekhar Azad Park",
-    },
-    {
-      image: {
-        src: "/images/3 (2).png",
-        alt: "Khusro Bagh, Allahabad",
-      },
-      centerTitle: "Khusro Bagh, Allahabad",
-    },
-    {
-      image: {
-        src: "/images/4 (1).png",
-        alt: "Allahabad Museum",
-      },
-      centerTitle: "Allahabad Museum",
-    },
-    {
-      image: {
-        src: "/images/2 (3).png",
-        alt: "Saints’ Cathedral",
-      },
-      centerTitle: "All Saints’ Cathedral",
-    },
-    {
-      image: {
-        src: "/images/3 (3).png",
-        alt: "significance",
-      },
-      centerTitle: "Mankameshwar Temple",
-    },
-    {
-      image: {
-        src: "/images/4 (2).png",
-        alt: "Saraswati Ghat",
-      },
-      centerTitle: "Saraswati Ghat",
+      centerTitle: "3 Nights Kumbh Mela Package",
     },
   ],
 };
@@ -650,9 +699,9 @@ export const ChooseUsData: MelaPackagesDataProps = {
     },
     {
       data: {
-        title: "Comfort & Convenience",
+        title: "Affordable & Accessible",
         description:
-          "Our luxurious tents provide modern amenities for a comfortable stay amid the spiritual excitement.",
+          "Enjoy a comfortable stay in our well-equipped tents, offering a budget-friendly option without compromising on quality.",
       },
       icon: <ComfortConvenience />,
       centerTitle: "Catering",
