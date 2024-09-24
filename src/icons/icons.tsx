@@ -493,14 +493,14 @@ export const CloseIcon = () => {
     >
       <path
         d="M18 6L6 18"
-        stroke="#000070"
+        stroke="#735240"
         strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M6 6L18 18"
-        stroke="#000070"
+        stroke="#735240"
         strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"

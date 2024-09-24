@@ -210,6 +210,10 @@ export const youTubeData: MelaPackagesDataProps = {
 export const MelaAccommodationData: MelaPackagesDataProps = {
   title: "Maha Kumbh Mela",
   strong: "Accommodation",
+  link: {
+    href: "#contact",
+    linkText: "Book now",
+  },
   items: [
     {
       // data: {
@@ -497,15 +501,64 @@ export const AttractionsCampData: MelaPackagesDataProps = {
   },
   items: [
     {
+      data: {
+        title: "2 Nights Kumbh Mela Package ",
+        subDescription:
+          "For those looking to experience the spiritual essence of the Maha Kumbh Mela during non-peak days, we offer a 2-night package available on the following dates: 18th to 19th January, 15th to 16th February, and 22nd to 23rd February. Priced at ₹11,800 per person on CP (Continental Plan), this package provides a perfect balance of comfort and cultural immersion.",
+        subDescription2: "The package includes:",
+        list: [
+          "Accommodation: Enjoy a comfortable tent stay for two nights.",
+          "Meals: Daily breakfast included.",
+          "Transfers: Convenient pick-up and drop-off from the railway station or airport.",
+        ],
+        subDescription3:
+          "This curated experience is designed for those who wish to explore the cultural and spiritual richness of the Kumbh Mela, while enjoying a relaxing stay during non-peak days.",
+        popup: [
+          {
+            title: "Day 1",
+            description: "Pick-up and drop service.",
+          },
+          {
+            title: "Day 2",
+            description:
+              "A boat ride at Sangam and a guided Akhada tour, where you’ll explore the spiritual world of Mahants and Sadhus..",
+          },
+        ],
+      },
       image: {
-        src: "/images/1.png",
+        src: "/images/a.png",
         alt: "2 Nights Kumbh Mela Package",
       },
       centerTitle: "2 Nights Kumbh Mela Package",
     },
     {
+      data: {
+        title: "3 Nights Kumbh Mela Package",
+        subDescription:
+          "For those seeking a complete spiritual experience during the Maha Kumbh Mela, we offer an exclusive 3-night package for the Snan days on 12th February and 26th February. This all-inclusive package is priced at ₹25,500 per person on CP (Continental Plan) and includes a comfortable tent stay, daily breakfast, and seamless transfers from the railway station or airport.",
+        subDescription2: "During your stay, you will experience:",
+        subDescription3:
+          "This immersive package not only covers your accommodation and meals but also ensures you partake in the most significant rituals of the Kumbh Mela, making it a truly transformative experience.",
+        popup: [
+          {
+            title: "Day 1",
+            description:
+              "A scenic boat ride at the Sangam for your pick-up and drop-off, allowing you to witness the beauty of the sacred confluence.",
+          },
+          {
+            title: "Day 2",
+            description:
+              "An escorted holy dip (Shahi Snan), where you can take part in this revered ritual.",
+          },
+          {
+            title: "Day 3",
+            description:
+              "A guided tour of the Akhadas, with a chance to interact with Mahants and Sadhus, gaining insights into their spiritual practices.",
+          },
+        ],
+      },
       image: {
-        src: "/images/3.png",
+        src: "/images/b.png",
         alt: "3 Nights Kumbh Mela Package",
       },
       centerTitle: "3 Nights Kumbh Mela Package",

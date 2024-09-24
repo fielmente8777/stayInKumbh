@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import src from "../../../public/images/banner_img2.webp";
+import src from "../../../public/images/kumbh-banner.png";
 import { useEffect } from "react";
 const ThankUPopUp = () => {
   const router = useRouter();

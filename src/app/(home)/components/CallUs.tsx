@@ -2,7 +2,7 @@ import { Section } from "@/components";
 import { FillCall } from "@/icons/icons";
 import Image from "next/image";
 import Link from "next/link";
-
+import { IoCall } from "react-icons/io5";
 const CallUs: React.FC = () => {
   return (
     <Section>
@@ -18,9 +18,9 @@ const CallUs: React.FC = () => {
             Call us to make a reservation!
           </h2>
 
-          <div className="flex max-md:flex-col lg:items-center text-base lg:text-[2rem]/[2.5rem]">
+          <div className="flex max-md:flex-col justify-center lg:items-center text-base lg:text-[2rem]/[2.5rem]">
             <span className="flex items-center gap-2 ">
-              <FillCall />
+              <IoCall />
               <Link
                 href="tel:+917062272888"
                 // target="_blank"

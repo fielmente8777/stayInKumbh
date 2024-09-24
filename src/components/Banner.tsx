@@ -30,7 +30,7 @@ const Banner: React.FC<Props> = ({ data }) => {
           classNameSwiper="mySwiper accommodation btn-position"
         >
           {(item) => (
-            <div className="relative w-full aspect-[4/1.2]">
+            <div className="relative w-full lg:aspect-[4/1.2] aspect-square">
               <Image
                 src={item.src}
                 alt="banner-image"
@@ -38,7 +38,7 @@ const Banner: React.FC<Props> = ({ data }) => {
                 className="object-cover"
               />
               <div className="absolute top-0 left-0 w-full h-full flex items-center justify-center bg-black-primary/40 lg:px-[3.37rem] px-4 py-6">
-                <div className="text-center flex flex-col justify-center max-w-4xl">
+                <div className="text-center flex flex-col justify-center max-w-4xl max-sm:px-2">
                   <h1 className="text-2xl max-md:tracking-wider lg:text-[2.5rem]/[3.125rem] lg:px-5 font-normal text-white capitalize ">
                     {item.title}
                   </h1>

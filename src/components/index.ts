@@ -15,6 +15,7 @@ import SEOVideo from "./SEOVideo";
 import PopupForm from "./PopupForm";
 import SectionHeading from "./SectionHeading";
 import CommonSection from "@/components/CommonSection";
+import FullScreenImageViewPopUP from './FullScreenImageViewPopUP';
 
 export {
   Section,
@@ -34,4 +35,5 @@ export {
   Call,
   SEOVideo,
   PopupForm,
+  FullScreenImageViewPopUP
 };

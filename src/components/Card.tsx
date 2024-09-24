@@ -1,5 +1,7 @@
+"use client";
 import { CardProps } from "@/types/type";
 import Image from "next/image";
+import Link from "next/link";
 
 const Card: React.FC<CardProps> = ({
   image,
@@ -14,17 +16,17 @@ const Card: React.FC<CardProps> = ({
 }) => {
   return (
     <div
-      // onClick={() => {
-      //   if (setOpen && setData) {
-      //     setOpen(true);
-      //     setData({
-      //       data,
-      //       image,
-      //       icon,
-      //       centerTitle,
-      //     });
-      //   }
-      // }}
+      onClick={() => {
+        if (setOpen && setData) {
+          setOpen(true);
+          setData({
+            data,
+            image,
+            icon,
+            centerTitle,
+          });
+        }
+      }}
       className={`${
         border && "border"
       } cursor-pointer group group-[&:hover]:shadow-2xl transition duration-1000 ease-linear rounded-sm overflow-hidden w-full`}
@@ -42,10 +44,17 @@ const Card: React.FC<CardProps> = ({
             className="object-cover group-hover:scale-110 transition duration-1000 ease-linear"
           />
           {centerTitle && (
-            <div className="absolute bottom-2 left-0 right-0 py-2 mx-3 rounded-md z-50 group-[&:hover]:w-full group-[&:hover]:h-full group-[&:hover]:mx-0 group-[&:hover]:bottom-0  flex items-center justify-center  bg-[#000000]/35 transition duration-1000 ease-linear">
-              <h3 className="  text-center text-xl   text-white font-semibold">
+            <div className="absolute transform bottom-10 left-1/2 -translate-x-1/2 translate-y-1/2">
+              {/* <h3 className="  text-center text-xl   text-white font-semibold">
                 {centerTitle}
-              </h3>
+              </h3> */}
+              <Link
+                href="#contact"
+                // target="_blank"
+                className="flex text-base gap-2 w-max lg:px-6 px-2 capitalize bg-[#E6E6E6] hover:bg-[#E6E6E6]/80 hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-lg py-2 font-normal border-2 border-solid border-white bg-primary text-blue-primary"
+              >
+                Book now
+              </Link>
             </div>
           )}
         </div>
@@ -59,15 +68,17 @@ const Card: React.FC<CardProps> = ({
           </span>
         </div>
       )}
-      {data && (
+      {/* {data && (
         <div className="flex flex-col gap-4 py-6 px-3">
-          <h3
-            className={`text-lg text-black-primary font-normal ${
-              center ? "text-center" : "text-start"
-            }`}
-          >
-            {data.title}
-          </h3>
+          {!centerTitle && (
+            <h3
+              className={`text-lg text-black-primary font-normal ${
+                center ? "text-center" : "text-start"
+              }`}
+            >
+              {data.title}
+            </h3>
+          )}
           {data.description && (
             <p
               className={`text-base text-gray-primary ${
@@ -78,7 +89,7 @@ const Card: React.FC<CardProps> = ({
             </p>
           )}
         </div>
-      )}
+      )} */}
     </div>
   );
 };

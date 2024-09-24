@@ -15,7 +15,7 @@ const Footer = () => {
         <footer className="lg:pt-10 bg-blue-primary/35 pt-3">
           <Container>
             <div className="grid lg:grid-cols-3 grid-cols-1 gap-6 pb-5">
-              <div className="flex   items-start justify-start w-full">
+              <div className="flex   items-start justify-start max-md:justify-center w-full">
                 <div className="aspect-[4/4] relative w-full max-w-40">
                   <Image src={Logo} alt="logo" fill className="object-cover" />
                 </div>
@@ -91,7 +91,7 @@ const Footer = () => {
                 </ul>
               </div>
               <div className="flex flex-col gap-5">
-                <h2 className="text-blue-primary capitalize text-4xl">
+                <h2 className="text-blue-primary capitalize lg:text-4xl text-2xl">
                   Subscribe to Our Newsletter
                 </h2>
                 <input

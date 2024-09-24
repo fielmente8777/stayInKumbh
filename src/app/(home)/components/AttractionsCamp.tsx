@@ -3,11 +3,13 @@ import {
   Card,
   CommonSection,
   Container,
+  FullScreenImageViewPopUP,
   Section,
   SliderSwip,
 } from "@/components";
 import { MelaPackagesDataProps } from "@/types/type";
 import Link from "next/link";
+import { useState } from "react";
 import { Autoplay, Pagination } from "swiper/modules";
 
 const AttractionsCamp: React.FC<MelaPackagesDataProps> = ({
@@ -16,14 +18,16 @@ const AttractionsCamp: React.FC<MelaPackagesDataProps> = ({
   link,
   strong,
 }) => {
+  const [open, setOpen] = useState(false);
+  const [popupData, setPopupData] = useState<
+    MelaPackagesDataProps["items"][number] | null
+  >(null);
   return (
     <CommonSection
       title={title}
-      href={link?.href}
-      label={link?.linkText}
       strong={strong}
       container={false}
-      containerClassName="max-w-5xl mx-auto py-7 mt-5"
+      containerClassName="max-w-5xl mx-auto mt-5"
     >
       <Container>
         <SliderSwip
@@ -49,9 +53,26 @@ const AttractionsCamp: React.FC<MelaPackagesDataProps> = ({
           }}
           classNameSwiper="mySwiper"
         >
-          {(item) => <Card {...item} border={false} />}
+          {(item) => (
+            <Card
+              {...item}
+              border={false}
+              setOpen={setOpen}
+              setData={setPopupData}
+            />
+          )}
         </SliderSwip>
       </Container>
+      {open && popupData && (
+        <FullScreenImageViewPopUP
+          setShowModal={setOpen}
+          src={popupData.image?.src || ""}
+          showModal={open}
+          data={popupData.data}
+          border
+          
+        />
+      )}
     </CommonSection>
   );
 };

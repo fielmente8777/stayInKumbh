@@ -66,6 +66,9 @@ export interface MelaPackagesDataProps {
             title?: string;
             description?: string;
             subDescription?: string;
+            subDescription2?: string;
+            subDescription3?: string;
+            list?: string[];
             href?: string;
             linkText?: string;
             videoLink?: string;
