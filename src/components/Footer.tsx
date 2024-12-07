@@ -7,14 +7,17 @@ import Link from "next/link";
 import { contactData } from "@/db/data";
 import { usePathname } from "next/navigation";
 import { OutLineMail } from "../icons/icons";
+import PopupForm from "./PopupForm";
+import { useState } from "react";
 const Footer = () => {
   const pathname = usePathname();
+  const [showModal, setShowModal] = useState(false);
   return (
     <>
       {pathname !== "/thank-you/" && (
         <footer className="lg:pt-10 bg-blue-primary/35 pt-3">
           <Container>
-            <div className="grid lg:grid-cols-3 grid-cols-1 gap-6 pb-5">
+            <div className="grid lg:grid-cols-2 grid-cols-1 gap-6 pb-5">
               <div className="flex   items-start justify-start max-md:justify-center w-full">
                 <div className="aspect-[4/4] relative w-full max-w-40">
                   <Image src={Logo} alt="logo" fill className="object-cover" />
@@ -90,7 +93,7 @@ const Footer = () => {
                   </li>
                 </ul>
               </div>
-              <div className="flex flex-col gap-5">
+              {/* <div className="flex flex-col gap-5">
                 <h2 className="text-blue-primary capitalize lg:text-4xl text-2xl">
                   Subscribe to Our Newsletter
                 </h2>
@@ -99,7 +102,7 @@ const Footer = () => {
                   placeholder="your email here"
                   className="w-full p-4 border border-solid capitalize bg-transparent outline-none placeholder:text-blue-primary/50 rounded-xl text-blue-primary border-blue-primary"
                 />
-              </div>
+              </div> */}
             </div>
           </Container>
           <div className="flex max-md:flex-col bg-blue-primary items-center justify-center gap-2 py-3">
@@ -118,6 +121,7 @@ const Footer = () => {
               • Designed & Developed by Eazotel
             </Link>
           </div>
+          <PopupForm showModal={showModal} setShowModal={setShowModal} />
         </footer>
       )}
     </>

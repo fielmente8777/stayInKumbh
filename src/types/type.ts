@@ -114,6 +114,7 @@ export interface CardProps {
     setOpen?: React.Dispatch<React.SetStateAction<boolean>>;
     setData?: React.Dispatch<React.SetStateAction<MelaPackagesDataProps['items'][number] | null>>;
     setSrc?: React.Dispatch<React.SetStateAction<string | null>>;
+    setShowModal?: React.Dispatch<React.SetStateAction<boolean>>;
 }
 
 export interface FeaturedPressReleasesType {

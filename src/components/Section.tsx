@@ -2,11 +2,12 @@ interface Props {
   className?: string;
   children: React.ReactNode;
   id?: string;
+  lgPy?: string
 }
 
-const Section: React.FC<Props> = ({ className, children, id }) => {
+const Section: React.FC<Props> = ({ className = "", children, id, lgPy }) => {
   return (
-    <section className={`${className ? className : "lg:py-10"} py-5`} id={id}>
+    <section className={`${className} ${lgPy ? lgPy : "lg:py-10"} py-5`} id={id}>
       {children}
     </section>
   );

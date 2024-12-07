@@ -2,12 +2,13 @@
 import { CloseIcon } from "@/icons/icons";
 import Image, { StaticImageData } from "next/image";
 import Link from "next/link";
-import { useCallback, useEffect } from "react";
+import { useCallback, useEffect, useState } from "react";
+import PopupForm from "./PopupForm";
 
 interface FullScreenImageViewPopUPProps {
-  setShowModal: React.Dispatch<React.SetStateAction<boolean>>;
+  setShowModalpopup: React.Dispatch<React.SetStateAction<boolean>>;
   src: string | StaticImageData;
-  showModal: boolean;
+  showModalpopup: boolean;
   border?: boolean;
   fcol?: boolean;
   data?: {
@@ -27,9 +28,9 @@ interface FullScreenImageViewPopUPProps {
 }
 
 const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
-  setShowModal,
+  setShowModalpopup,
   src,
-  showModal,
+  showModalpopup,
   data,
   border = true,
   fcol = true,
@@ -37,10 +38,10 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
   const handleKeydown = useCallback(
     (event: KeyboardEvent) => {
       if (event.key === "Escape") {
-        setShowModal(false);
+        setShowModalpopup(false);
       }
     },
-    [setShowModal]
+    [setShowModalpopup]
   );
 
   useEffect(() => {
@@ -52,10 +53,12 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
     };
   }, [handleKeydown]);
 
+  const [open, setOpen] = useState(false);
+
   return (
     <section
       className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#29422C] bg-opacity-75 transition duration-1000 ease py-5"
-      onClick={() => setShowModal(false)}
+      onClick={() => setShowModalpopup(false)}
     >
       <div
         className="w-full max-w-7xl h-full bg-white px-24 py-14 max-md:p-4 overflow-hidden"
@@ -66,15 +69,16 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
             {data?.title}
           </h2>
           <div className="flex gap-4 items-center">
-            <Link
-              href="https://wa.me/+917998888851?text=Hello"
-              target="_blank"
+            <button
+              // href="https://wa.me/+917998888851?text=Hello"
+              // target="_blank"
+              onClick={() => setOpen(true)}
               className="flex text-base gap-2 w-max lg:px-6 px-2 capitalize bg-blue-primary hover:bg-white hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-lg py-2 font-medium border border-solid border-blue-primary bg-primary text-white"
             >
               Book now
-            </Link>
+            </button>
             <button
-              onClick={() => setShowModal(false)}
+              onClick={() => setShowModalpopup(false)}
               className="w-8 h-8 rounded-full flex items-center hover:shadow-md justify-center shadow-lg shadow-blue-primary hover:scale-110 duration-700"
             >
               <CloseIcon />
@@ -138,16 +142,18 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
             </div>
           )}
           <div className="w-full flex justify-center my-5">
-            <Link
-              href="https://wa.me/+917998888851?text=Hello"
-              target="_blank"
+            <button
+              // href="https://wa.me/+917998888851?text=Hello"
+              // target="_blank"
+              onClick={() => setOpen(true)}
               className="flex text-base gap-2 w-max lg:px-6 px-2 capitalize bg-blue-primary hover:bg-white hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-lg py-2 font-medium border border-solid border-blue-primary bg-primary text-white"
             >
               Book now
-            </Link>
+            </button>
           </div>
         </div>
       </div>
+      {setOpen && <PopupForm setShowModal={setOpen} showModal={open} />}
     </section>
   );
 };

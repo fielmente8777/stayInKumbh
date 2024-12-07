@@ -417,7 +417,7 @@ export const MelaAccommodationData: MelaPackagesDataProps = {
 };
 export const Facilites: MelaPackagesDataProps = {
   title: "Our",
-  strong: "Facilites",
+  strong: "Amenities",
   link: {
     href: "/",
     linkText: "Book now",
@@ -737,7 +737,7 @@ export const ChooseUsData: MelaPackagesDataProps = {
   title: "Why Choose",
   strong: "Stay In Kumbh",
   link: {
-    href: "/",
+    href: "#contact",
     linkText: "Book now",
   },
   items: [
@@ -748,7 +748,7 @@ export const ChooseUsData: MelaPackagesDataProps = {
           "Stay at the heart of the Kumbh Mela, with effortless access to the bathing ghats and major processions.",
       },
       icon: <OutLineLocationLarge />,
-      centerTitle: "Catering",
+      // centerTitle: "Catering",
     },
     {
       data: {
@@ -757,7 +757,7 @@ export const ChooseUsData: MelaPackagesDataProps = {
           "Enjoy a comfortable stay in our well-equipped tents, offering a budget-friendly option without compromising on quality.",
       },
       icon: <ComfortConvenience />,
-      centerTitle: "Catering",
+      // centerTitle: "Catering",
     },
     {
       data: {
@@ -766,7 +766,7 @@ export const ChooseUsData: MelaPackagesDataProps = {
           "Experience a secure and protected environment with 24/7 security and medical facilities.",
       },
       icon: <SafetySecurity />,
-      centerTitle: "Catering",
+      // centerTitle: "Catering",
     },
   ],
 };

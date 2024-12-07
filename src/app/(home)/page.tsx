@@ -25,8 +25,8 @@ export default function Home() {
       <KumbhMela {...cardData} />
       <ChooseUs {...ChooseUsData} />
       <AttractionsCamp {...AttractionsCampData} />
+      <Facilities {...Facilites} />
       <MelaAccommodation {...MelaAccommodationData} />
-      {/* <Facilities {...Facilites} /> */}
       <Location src={""} title="Our" bold="Location" />
       <CallUs />
     </main>

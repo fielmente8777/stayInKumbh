@@ -57,11 +57,11 @@ const TwoColGridCard: React.FC<TwoColCardprops> = ({
               </div>
             )}
           </div>
-          {form && (
+          {/* {form && (
             <div className="flex flex-col justify-between gap-5 col-span-1">
               <Form />
             </div>
-          )}
+          )} */}
         </div>
       </Container>
     </Section>

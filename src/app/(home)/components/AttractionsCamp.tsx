@@ -4,6 +4,7 @@ import {
   CommonSection,
   Container,
   FullScreenImageViewPopUP,
+  PopupForm,
   Section,
   SliderSwip,
 } from "@/components";
@@ -22,6 +23,9 @@ const AttractionsCamp: React.FC<MelaPackagesDataProps> = ({
   const [popupData, setPopupData] = useState<
     MelaPackagesDataProps["items"][number] | null
   >(null);
+  const [showModal, setShowModal] = useState(false);
+
+
   return (
     <CommonSection
       title={title}
@@ -33,11 +37,11 @@ const AttractionsCamp: React.FC<MelaPackagesDataProps> = ({
         <SliderSwip
           data={items}
           modules={[Pagination, Autoplay]}
-          // autoplay={{
-          //   delay: 4000,
-          //   disableOnInteraction: false,
-          // }}
-          // loop={true}
+          autoplay={{
+            delay: 4000,
+            disableOnInteraction: false,
+          }}
+          loop={true}
           speed={1000}
           pagination={{
             clickable: true,
@@ -59,20 +63,24 @@ const AttractionsCamp: React.FC<MelaPackagesDataProps> = ({
               border={false}
               setOpen={setOpen}
               setData={setPopupData}
+              setShowModal={setShowModal}
             />
           )}
         </SliderSwip>
       </Container>
       {open && popupData && (
         <FullScreenImageViewPopUP
-          setShowModal={setOpen}
+          setShowModalpopup={setOpen}
           src={popupData.image?.src || ""}
-          showModal={open}
+          showModalpopup={open}
           data={popupData.data}
           border
-          
+
         />
       )}
+
+      {showModal && <PopupForm setShowModal={setShowModal} showModal={showModal} />}
+
     </CommonSection>
   );
 };

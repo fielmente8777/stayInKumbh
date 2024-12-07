@@ -13,7 +13,7 @@ const NavBar = () => {
   return (
     <>
       {pathname !== "/thank-you/" && (
-        <header className="py-5">
+        <header className="py-3">
           <Container>
             <div className="w-full flex justify-between items-center">
               <div className="flex items-center justify-center gap-4">

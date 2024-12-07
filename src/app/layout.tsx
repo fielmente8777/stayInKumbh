@@ -29,6 +29,7 @@ export default function RootLayout({
     <html lang="en">
       <body
         className={`font-prompt antialiased`}
+        suppressHydrationWarning={true}
       >
         <NavBar />
         {children}

@@ -1,8 +1,11 @@
+"use client";
 import { CommonSectionProps } from "@/types/type";
 import Section from "./Section";
 import Container from "./Container";
 import SectionHeading from "./SectionHeading";
 import Link from "next/link";
+import PopupForm from './PopupForm';
+import { useState } from "react";
 
 const CommonSection: React.FC<CommonSectionProps> = ({
   children,
@@ -15,6 +18,8 @@ const CommonSection: React.FC<CommonSectionProps> = ({
   container = true,
   containerClassName = "",
 }) => {
+
+  const [showModal, setShowModal] = useState(false);
   return (
     <Section>
       <Container>
@@ -32,15 +37,17 @@ const CommonSection: React.FC<CommonSectionProps> = ({
       {label && (
         <Container>
           <div className="mt-5 flex items-center justify-center">
-            <Link
-              href={href ? href : "/"}
+            <button
+              // href={href ? href : "/"}
+              onClick={() => setShowModal(true)}
               className="flex w-max gap-2 px-6 capitalize bg-blue-primary hover:bg-white hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-lg py-3 font-medium border border-solid border-blue-primary bg-primary text-white"
             >
               {label}
-            </Link>
+            </button>
           </div>
         </Container>
       )}
+      {showModal && <PopupForm setShowModal={setShowModal} showModal={showModal} />}
     </Section>
   );
 };

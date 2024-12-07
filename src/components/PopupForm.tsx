@@ -1,13 +1,17 @@
 "use client";
 import Image from "next/image";
-import { useEffect, useState, useCallback, useRef } from "react";
-
+import { useEffect, useCallback, useRef } from "react";
+import { IoClose } from "react-icons/io5";
 import Form from "./Form";
+interface PopupFormProps {
+  showModal: boolean;
+  setShowModal: React.Dispatch<React.SetStateAction<boolean>>;
+}
 
-const PopupForm = () => {
+const PopupForm: React.FC<PopupFormProps> = ({ showModal, setShowModal }) => {
   // const [openPopup, setOpenPopup] = useState(false);
   // const [popupMsg, setPopupMsg] = useState("");
-  const [showModal, setShowModal] = useState(false);
+  // const [showModal, setShowModal] = useState(false);
 
   // useRef to store intervalId
   const intervalIdRef = useRef<NodeJS.Timeout | null>(null);
@@ -38,31 +42,31 @@ const PopupForm = () => {
   return (
     <>
       {showModal && (
-        <section className="fixed z-50 w-full h-screen bg-black bg-opacity-70 top-0 left-0 ">
-          <article className="flex justify-center items-center h-full py-20 overflow-y-auto overflow-x-hidden max-md:px-4">
-            <div className="w-full max-w-4xl max-md:mt-20  border shadow-xl p-4 relative rounded-md bg-[#E6E6E6]">
-              <button
-                onClick={closeModal}
-                className="absolute top-[-19px] right-[-19px] w-10 h-10 flex justify-center items-center text-lg rounded-full bg-blue-primary text-white"
+        <section className="fixed z-50 w-full h-screen flex items-center justify-center bg-blue-primary bg-opacity-50 top-0 left-0 ">
+          <div className="flex justify-center items-center w-full">
+            <div className="w-full max-w-4xl max-md:px-4">
+              <div
+                className="w-full relative aspect-[4/2.2] max-md:aspect-[4/5.5] rounded-lg"
+              // style={{ backgroundImage: `url('/images/1 5.png')` }}
               >
-                X
-              </button>
-              <div className="flex items-center max-md:flex-col justify-center max-md:gap-0 gap-3 w-full">
-                <div className="relative w-full aspect-[4/4.1]  max-md:-mb-16">
-                  <Image
-                    src="/images/formimg.png"
-                    alt="Hospitality Marketing"
-                    fill
-                    className="object-cover rounded-lg"
-                    priority={true}
-                  />
-                </div>
-                <div className="w-full max-md:mt-12">
-                  <Form />
+                <button
+                  className="absolute -top-4 -right-4 w-8 aspect-square z-10 bg-blue-primary flex justify-center items-center rounded-full hover:bg-blue-primary/80 transition-all"
+                  onClick={closeModal}
+                >
+                  <IoClose size={25} color="white" />
+                </button>
+                <Image
+                  src="/images/bathing-banner.png"
+                  alt="form-image"
+                  fill
+                  className="object-cover rounded-lg"
+                />
+                <div className="absolute top-0 flex lg:justify-end justify-center items-center p-5 max-md:p-3 max-md:-mt-4 right-0 w-full h-full">
+                  <Form  />
                 </div>
               </div>
             </div>
-          </article>
+          </div>
         </section>
       )}
       {/* {openPopup && (

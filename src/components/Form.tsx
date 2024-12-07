@@ -162,7 +162,7 @@ const Form = () => {
   return (
     <form
       onSubmit={handleSubmit}
-      className="flex flex-col gap-4 max-md:px-4 p-6 max-md:mt-6 text-base rounded-lg lg:max-w-[24.875rem] w-full bg-white/70 border border-blue-primary"
+      className="flex flex-col gap-4 max-md:px-4 p-6 text-base rounded-lg lg:max-w-[24.875rem] w-full bg-white/70 border border-blue-primary"
       id="contact"
     >
       <h2 className="text-xl lg:text-[2rem]/[2.5rem] font-normal text-blue-primary">
