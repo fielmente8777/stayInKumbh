@@ -46,7 +46,7 @@ const PopupForm: React.FC<PopupFormProps> = ({ showPopUpForm, setShowPopUpForm }
           <div className="flex justify-center items-center w-full">
             <div className="w-full max-w-4xl max-md:px-4">
               <div
-                className="w-full relative aspect-[4/2.2] max-md:aspect-[4/5.5] rounded-lg"
+                className="w-full relative aspect-[4/2.2] max-md:aspect-[4/6] rounded-sm"
               // style={{ backgroundImage: `url('/images/1 5.png')` }}
               >
                 <button
@@ -61,7 +61,7 @@ const PopupForm: React.FC<PopupFormProps> = ({ showPopUpForm, setShowPopUpForm }
                   fill
                   className="object-resize rounded-lg"
                 />
-                <div className="absolute top-0 flex lg:justify-end justify-center items-center p-5 max-md:p-3 max-md:-mt-4 right-0 w-full h-full">
+                <div className="absolute top-0 flex lg:justify-end justify-center items-center p-5 max-md:p-3 right-0 w-full h-full">
                   <Form  />
                 </div>
               </div>
