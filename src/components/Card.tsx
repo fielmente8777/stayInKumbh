@@ -14,7 +14,7 @@ const Card: React.FC<CardProps> = ({
   aspect,
   setOpen,
   setData,
-  setShowModal
+  setShowPopUpForm
 }) => {
   return (
     <div
@@ -51,13 +51,12 @@ const Card: React.FC<CardProps> = ({
               <button
                 onClick={(e) => {
                   e.stopPropagation()
-                  setShowModal && setShowModal(true)
-                  console.log("clicked", setShowModal)
+                  setShowPopUpForm && setShowPopUpForm(true)
                 }
                 }
                 // href="#contact"
                 // target="_blank"
-                className="flex text-base gap-2 w-max lg:px-6 px-2 z-20 capitalize bg-[#E6E6E6] hover:bg-[#E6E6E6]/80 hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-lg py-2 font-normal border-2 border-solid border-white bg-primary text-blue-primary"
+                className="flex text-base gap-2 w-max lg:px-6 px-2 z-20 capitalize bg-[#E6E6E6] hover:bg-[#E6E6E6]/80 hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-sm py-2 font-normal border-2 border-solid border-white bg-primary text-blue-primary"
               >
                 Book now
               </button>

@@ -9,7 +9,7 @@ export interface Link {
 export interface BannerProps {
     src: string | StaticImageData;
     alt?: string;
-    title?: string;
+    title?: string | TrustedHTML;
     description?: string;
 }
 
@@ -114,7 +114,7 @@ export interface CardProps {
     setOpen?: React.Dispatch<React.SetStateAction<boolean>>;
     setData?: React.Dispatch<React.SetStateAction<MelaPackagesDataProps['items'][number] | null>>;
     setSrc?: React.Dispatch<React.SetStateAction<string | null>>;
-    setShowModal?: React.Dispatch<React.SetStateAction<boolean>>;
+    setShowPopUpForm?: React.Dispatch<React.SetStateAction<boolean>>;
 }
 
 export interface FeaturedPressReleasesType {

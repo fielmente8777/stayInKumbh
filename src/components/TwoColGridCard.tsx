@@ -20,25 +20,23 @@ const TwoColGridCard: React.FC<TwoColCardprops> = ({
     <Section>
       <Container>
         <div
-          className={`lg:grid ${
-            form ? "grid-cols-3" : "grid-cols-2"
-          } flex flex-col gap-14 max-md:gap-5`}
+          className={`lg:grid ${form ? "grid-cols-3" : "grid-cols-2"
+            } flex flex-col gap-14 max-md:gap-5`}
         >
           {image && (
-            <div className="relative aspect-[4/2.5] img_hover rounded-lg overflow-hidden">
+            <div className="relative aspect-[4/2.65] img_hover rounded-sm overflow-hidden">
               <Image
                 priority={true}
                 src={image.src}
-                alt={`${image.alt ? image.alt : "avatar"}`}
+                alt={title}
                 fill
-                className="object-cover img rounded-lg"
+                className="object-cover img rounded-sm"
               />
             </div>
           )}
           <div
-            className={`flex flex-col gap-5 ${
-              form && "col-span-2"
-            }`}
+            className={`flex flex-col gap-5 ${form && "col-span-2"
+              }`}
           >
             <SectionHeading title={title} strong={strong} />
 

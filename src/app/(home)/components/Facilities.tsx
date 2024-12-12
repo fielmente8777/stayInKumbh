@@ -12,14 +12,14 @@ const Facilities: React.FC<MelaPackagesDataProps> = ({
 }) => {
   return (
     <CommonSection title={title} href={link?.href} label={link?.linkText} strong={strong}>
-      <div className="lg:grid lg:grid-cols-4 gap-x-[4.5rem] gap-y-[3.75rem] justify-center items-center my-8 hidden">
+      <div className="lg:flex flex-wrap items-center justify-center gap-16 my-10 hidden w-full">
         {items.map((item, index) => (
-          <div className="w-full border border-blue-primary hover:scale-y-110 ease-in duration-700 py-3" key={index}>
-            <div className="flex group flex-col items-center justify-center gap-6">
+          <div className="max-w-[250px] w-full border border-blue-primary hover:scale-y-110 shadow-xl aspect-[4/2.9] transition ease-in duration-700 py-6" key={index}>
+            <div className="flex group flex-col items-center justify-center gap-8">
               <div className="mr-2 group-hover:-translate-y-1 group-hover:scale-110 transition duration-1000 ease-in-out w-max">
                 {item.icon}
               </div>
-              <h3 className="text-lg font-normal text-blue-primary max-w-[12rem] w-full text-center capitalize">
+              <h3 className="text-lg font-normal text-blue-primary max-w-[11.5rem] w-full text-center capitalize">
                 {item.data?.title}
               </h3>
             </div>

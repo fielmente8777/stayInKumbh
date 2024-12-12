@@ -6,9 +6,10 @@ const KumbhMela: React.FC<TwoColCardprops> = ({
   description,
   description2,
   strong,
+  image,
 }) => {
   return (
-    <TwoColGridCard {...{ title, strong, description, description2 }} form />
+    <TwoColGridCard {...{ title, strong, description, description2,image }} />
   );
 };
 

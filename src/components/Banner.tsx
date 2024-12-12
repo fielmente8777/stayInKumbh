@@ -53,21 +53,19 @@ const Banner: React.FC<Props> = ({ data }) => {
           )}
         </SliderSwip>
         <div className="pagination pagination_banner flex justify-center items-center gap-1 mt-5"></div> */}
-        <div className="lg:aspect-[4/1.5] aspect-[4/7] relative w-full">
+        <div className="lg:aspect-[4/1.5] aspect-[4/8.5] relative w-full">
           <Image
             src={data[0].src}
             alt="banner-image"
             fill
             className="object-cover"
           />
-          <div className="absolute top-0 left-0 flex items-center justify-center w-full h-full bg-black-primary/40 lg:px-[3.37rem] px-4 py-6">
+          <div className="absolute top-0 left-0 flex items-center justify-center w-full h-full bg-black-primary/40 lg:px-[3.37rem]  lg:py-6">
             <Container>
               <div className="w-full h-full grid lg:grid-cols-2 grid-cols-1 items-center justify-center gap-5">
                 <div className=" flex flex-col justify-center gap-4">
-                  <h1 className="text-2xl max-md:tracking-wider lg:text-[2.5rem]/[3.125rem] font-normal text-white capitalize ">
-                    {data[0].title}
-                  </h1>
-                  <p className="text-white mt-4 lg:text-lg">
+                  <h1 className="text-2xl max-md:tracking-wider lg:text-[2.5rem]/[3.125rem] font-normal text-white capitalize " dangerouslySetInnerHTML={{ __html: data[0]?.title ? data[0]?.title : "" }} />
+                  <p className="text-white mt-4 lg:text-lg text-base">
                     {data[0].description}
                   </p>
                 </div>

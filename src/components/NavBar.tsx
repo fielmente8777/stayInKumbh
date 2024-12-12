@@ -17,7 +17,7 @@ const NavBar = () => {
           <Container>
             <div className="w-full flex justify-between items-center">
               <div className="flex items-center justify-center gap-4">
-                <div className="relative aspect-[1/1] lg:w-[80px] w-[55px]">
+                <div className="relative aspect-[4/2.8] h-[70px]">
                   <Image
                     src={Logo}
                     alt="Logo"

@@ -53,7 +53,7 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
     };
   }, [handleKeydown]);
 
-  const [open, setOpen] = useState(false);
+  const [showPopUpForm, setShowPopUpForm] = useState(false);
 
   return (
     <section
@@ -72,8 +72,8 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
             <button
               // href="https://wa.me/+917998888851?text=Hello"
               // target="_blank"
-              onClick={() => setOpen(true)}
-              className="flex text-base gap-2 w-max lg:px-6 px-2 capitalize bg-blue-primary hover:bg-white hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-lg py-2 font-medium border border-solid border-blue-primary bg-primary text-white"
+              onClick={() => setShowPopUpForm(true)}
+              className="flex text-base gap-2 w-max lg:px-6 px-2 capitalize bg-blue-primary hover:bg-white hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-sm py-2 font-medium border border-solid border-blue-primary bg-primary text-white"
             >
               Book now
             </button>
@@ -145,15 +145,15 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
             <button
               // href="https://wa.me/+917998888851?text=Hello"
               // target="_blank"
-              onClick={() => setOpen(true)}
-              className="flex text-base gap-2 w-max lg:px-6 px-2 capitalize bg-blue-primary hover:bg-white hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-lg py-2 font-medium border border-solid border-blue-primary bg-primary text-white"
+              onClick={() => setShowPopUpForm(true)}
+              className="flex text-base gap-2 w-max lg:px-6 px-2 capitalize bg-blue-primary hover:bg-white hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-sm py-2 font-medium border border-solid border-blue-primary bg-primary text-white"
             >
               Book now
             </button>
           </div>
         </div>
       </div>
-      {setOpen && <PopupForm setShowModal={setOpen} showModal={open} />}
+      {showPopUpForm && <PopupForm setShowPopUpForm={setShowPopUpForm} showPopUpForm={showPopUpForm} />}
     </section>
   );
 };

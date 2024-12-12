@@ -11,19 +11,19 @@ import PopupForm from "./PopupForm";
 import { useState } from "react";
 const Footer = () => {
   const pathname = usePathname();
-  const [showModal, setShowModal] = useState(false);
+  const [showPopUpForm, setShowPopUpForm] = useState(false);
   return (
     <>
       {pathname !== "/thank-you/" && (
         <footer className="lg:pt-10 bg-blue-primary/35 pt-3">
           <Container>
-            <div className="grid lg:grid-cols-2 grid-cols-1 gap-6 pb-5">
+            <div className="grid lg:grid-cols-3 grid-cols-1 gap-1 pb-5">
               <div className="flex   items-start justify-start max-md:justify-center w-full">
-                <div className="aspect-[4/4] relative w-full max-w-40">
-                  <Image src={Logo} alt="logo" fill className="object-cover" />
+                <div className="aspect-[4/2.5] relative h-[155px]">
+                  <Image src={Logo} alt="logo" fill className="object-contain" />
                 </div>
               </div>
-              <div className="lg:-ms-10">
+              <div className="">
                 <ul className="flex flex-col gap-5 text-lg px-2">
                   <li>
                     <span className="flex gap-2">
@@ -51,6 +51,11 @@ const Footer = () => {
                     </Link>
                   </li>
 
+
+                </ul>
+              </div>
+              <div className="">
+                <ul className="flex flex-col gap-5 text-lg">
                   <li className="flex max-md:flex-col lg:items-center text-blue-primary text-wrap">
                     <span className="flex items-center gap-2">
                       <OutLineCall />
@@ -61,7 +66,7 @@ const Footer = () => {
                       >
                         +91 7062272888
                       </Link>{" "}
-                      /
+                      / {" "}
                     </span>
 
                     <Link
@@ -75,21 +80,21 @@ const Footer = () => {
                     <span className="flex items-center gap-2">
                       <OutLineMail />
                       <Link
-                        href={`mailto:info@eracamps.com`}
+                        href={`mailto:infotentinkumbh@gmail.com`}
                         // target="_blank"
                         className="hover:text-black-primary text-blue-primary"
                       >
-                        info@eracamps.com
+                        infotentinkumbh@gmail.com
                       </Link>{" "}
-                      /
+                      {/* / */}
                     </span>
 
-                    <Link
+                    {/* <Link
                       className="hover:text-black-primary text-blue-primary max-md:ps-8"
                       href="mailto:diarathore@eracamps.com"
                     >
                       diarathore@eracamps.com
-                    </Link>
+                    </Link> */}
                   </li>
                 </ul>
               </div>
@@ -108,7 +113,7 @@ const Footer = () => {
           <div className="flex max-md:flex-col bg-blue-primary items-center justify-center gap-2 py-3">
             <OutLineCopyRight />
             <span className="text-white text-center">
-              Copyright STAYINKUMBH
+              Copyright TENTINKUMBH
             </span>
             <span className="text-white text-center">
               • All rights reserved
@@ -121,7 +126,7 @@ const Footer = () => {
               • Designed & Developed by Eazotel
             </Link>
           </div>
-          <PopupForm showModal={showModal} setShowModal={setShowModal} />
+          <PopupForm showPopUpForm={showPopUpForm} setShowPopUpForm={setShowPopUpForm} />
         </footer>
       )}
     </>

@@ -19,7 +19,7 @@ const CommonSection: React.FC<CommonSectionProps> = ({
   containerClassName = "",
 }) => {
 
-  const [showModal, setShowModal] = useState(false);
+  const [showPopUpForm, setShowPopUpForm] = useState(false);
   return (
     <Section>
       <Container>
@@ -39,15 +39,15 @@ const CommonSection: React.FC<CommonSectionProps> = ({
           <div className="mt-5 flex items-center justify-center">
             <button
               // href={href ? href : "/"}
-              onClick={() => setShowModal(true)}
-              className="flex w-max gap-2 px-6 capitalize bg-blue-primary hover:bg-white hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-lg py-3 font-medium border border-solid border-blue-primary bg-primary text-white"
+              onClick={() => setShowPopUpForm(true)}
+              className="flex w-max gap-2 px-6 capitalize bg-blue-primary hover:bg-white hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-sm py-3 font-medium border border-solid border-blue-primary bg-primary text-white"
             >
               {label}
             </button>
           </div>
         </Container>
       )}
-      {showModal && <PopupForm setShowModal={setShowModal} showModal={showModal} />}
+      {showPopUpForm && <PopupForm setShowPopUpForm={setShowPopUpForm} showPopUpForm={showPopUpForm} />}
     </Section>
   );
 };

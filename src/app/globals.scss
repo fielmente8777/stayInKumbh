@@ -21,12 +21,15 @@
   }
 }
 
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   scroll-behavior: smooth;
+}
+
+b,strong{
+  font-weight: 600;
 }
 
 ::-webkit-scrollbar {
@@ -54,7 +57,6 @@
     padding: 0 1.65rem;
   }
 }
-
 
 .pagination,
 .pagination__facilities {
@@ -126,4 +128,12 @@
     top: 42%;
     transform: translateY(-50%);
   }
+}
+
+.box_shadow {
+  background: #fff;
+
+  box-shadow:
+    0px 10px 36px 0px rgba(0, 0, 0, 0.16),
+    0px 0px 0px 1px rgba(0, 0, 0, 0.06);
 }

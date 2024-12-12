@@ -1,6 +1,7 @@
 // data
 
 import {
+  ComfortableMattress,
   ComfortConvenience,
   DedicatedTravelDesk,
   EveningGangaArti,
@@ -12,9 +13,12 @@ import {
   OutLineLocationLarge,
   OutLineMailWhite,
   PicturesqueDiningArea,
+  PrivateAttachedBathroom,
   RoomHeater,
   RunningHotColdWater,
   SafetySecurity,
+  SpaciousAccommodation,
+  TwinBed,
   WoodenFlooring,
   Yagyashala,
   YoutubeIcon,
@@ -31,7 +35,7 @@ export const BannerData: BannerProps[] = [
   {
     src: "./images/bathing-banner.png",
     title:
-      "For the first time ever, experience such low prices for Khumb Mela!",
+      `For the first time ever, experience such <b>low prices</b> for <strong>Khumb Mela!</strong>`,
     description:
       "Don’t miss out on this incredible opportunity to save big while embracing the spirit of Khumb Mela!",
   },
@@ -126,6 +130,9 @@ export const cardData: TwoColCardprops = {
     "Pilgrims gather to take holy dips in these rivers, especially at the Triveni Sangam in Prayagraj, where the Ganges, Yamuna, and the mythical Saraswati converge. Along with the spiritual significance, Kumbh Mela offers a rich cultural celebration, creating a unique spectacle of faith and divinity that captivates the world.”",
   linkText: "Book now",
   href: "/",
+  image: {
+    src: "/images/about_img.webp"
+  }
 };
 
 export const youTubeData: MelaPackagesDataProps = {
@@ -425,15 +432,21 @@ export const Facilites: MelaPackagesDataProps = {
   items: [
     {
       data: {
-        title: "Meditation and Yoga Centre",
+        title: "Spacious accommodation",
       },
-      icon: <MeditationandYogaCentre />,
+      icon: <SpaciousAccommodation />,
     },
     {
       data: {
-        title: "Dedicated Travel Desk",
+        title: "Comfortable mattress",
       },
-      icon: <DedicatedTravelDesk />,
+      icon: <ComfortableMattress />,
+    },
+    {
+      data: {
+        title: "Private attached bathroom",
+      },
+      icon: <PrivateAttachedBathroom />,
     },
     {
       data: {
@@ -443,28 +456,17 @@ export const Facilites: MelaPackagesDataProps = {
     },
     {
       data: {
-        title: "Picturesque Dining Area",
+        title: "Twin Bed",
       },
-      icon: <PicturesqueDiningArea />,
+      icon: <TwinBed />,
     },
-    // {
-    //   data: {
-    //     title: "wooden flooring",
-    //   },
-    //   icon: <WoodenFlooring />,
-    // },
     {
       data: {
         title: "Yagyashala",
       },
       icon: <Yagyashala />,
     },
-    {
-      data: {
-        title: "First Aid Tent",
-      },
-      icon: <FirstAidTent />,
-    },
+
     {
       data: {
         title: "Free Wifi",
@@ -476,6 +478,18 @@ export const Facilites: MelaPackagesDataProps = {
         title: "Room Heater",
       },
       icon: <RoomHeater />,
+    },
+    {
+      data: {
+        title: "First Aid Tent",
+      },
+      icon: <FirstAidTent />,
+    },
+    {
+      data: {
+        title: "evening ganga arti",
+      },
+      icon: <EveningGangaArti />,
     },
     // {
     //   data: {
@@ -735,7 +749,7 @@ export const FeaturedPressReleasesData: FeaturedPressReleasesType = {
 
 export const ChooseUsData: MelaPackagesDataProps = {
   title: "Why Choose",
-  strong: "Stay In Kumbh",
+  strong: `”Tent In Kumbh”`,
   link: {
     href: "#contact",
     linkText: "Book now",

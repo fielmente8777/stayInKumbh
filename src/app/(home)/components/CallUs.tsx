@@ -6,14 +6,14 @@ import { IoCall } from "react-icons/io5";
 const CallUs: React.FC = () => {
   return (
     <Section>
-      <div className="max-w-[1600px] mx-auto relative aspect-[4/1.4] max-md:aspect-[4/4.5] w-full">
+      <div className="max-w-[1600px] mx-auto relative aspect-[4/1.4] max-md:aspect-[4/5.5] w-full">
         <Image
           src="/images/kumbh-banner.png"
           alt="mela image"
           fill
           className="object-cover"
         />
-        <div className="absolute top-0 left-0 flex items-center justify-center w-full h-full bg-black-primary/40 lg:px-[3.37rem] px-4 py-6">
+        <div className="absolute top-0 left-0 flex items-center justify-center w-full h-full bg-black-primary/40 lg:px-[3.37rem]">
           <Container>
             <div className="w-full h-full lg:grid lg:grid-cols-2 flex  items-center justify-center gap-5">
               <div className="max-md:hidden">

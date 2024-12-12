@@ -24,7 +24,9 @@ export default function Home() {
       <Banner data={BannerData} />
       <KumbhMela {...cardData} />
       <ChooseUs {...ChooseUsData} />
-      <AttractionsCamp {...AttractionsCampData} />
+      <div className="box_shadow max-w-[1600px] mx-auto">
+        <AttractionsCamp {...AttractionsCampData} />
+      </div>
       <Facilities {...Facilites} />
       <MelaAccommodation {...MelaAccommodationData} />
       <Location src={""} title="Our" bold="Location" />

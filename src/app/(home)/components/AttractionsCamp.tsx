@@ -2,7 +2,6 @@
 import {
   Card,
   CommonSection,
-  Container,
   FullScreenImageViewPopUP,
   PopupForm,
   Section,
@@ -23,51 +22,49 @@ const AttractionsCamp: React.FC<MelaPackagesDataProps> = ({
   const [popupData, setPopupData] = useState<
     MelaPackagesDataProps["items"][number] | null
   >(null);
-  const [showModal, setShowModal] = useState(false);
+  const [showPopUpForm, setShowPopUpForm] = useState(false);
 
 
   return (
     <CommonSection
       title={title}
       strong={strong}
-      container={false}
-      containerClassName="max-w-5xl mx-auto mt-5"
+      container
+      containerClassName="max-w-5xl mx-auto mt-5 lg:mt-12 shawdow-lg"
     >
-      <Container>
-        <SliderSwip
-          data={items}
-          modules={[Pagination, Autoplay]}
-          autoplay={{
-            delay: 4000,
-            disableOnInteraction: false,
-          }}
-          loop={true}
-          speed={1000}
-          pagination={{
-            clickable: true,
-            type: "bullets",
-            el: ".pagination-date",
-          }}
-          spaceBetween={10}
-          breakpoints={{
-            768: {
-              slidesPerView: 2,
-              spaceBetween: 15,
-            },
-          }}
-          classNameSwiper="mySwiper"
-        >
-          {(item) => (
-            <Card
-              {...item}
-              border={false}
-              setOpen={setOpen}
-              setData={setPopupData}
-              setShowModal={setShowModal}
-            />
-          )}
-        </SliderSwip>
-      </Container>
+      <SliderSwip
+        data={items}
+        modules={[Pagination, Autoplay]}
+        autoplay={{
+          delay: 4000,
+          disableOnInteraction: false,
+        }}
+        loop={true}
+        speed={1000}
+        pagination={{
+          clickable: true,
+          type: "bullets",
+          el: ".pagination-date",
+        }}
+        spaceBetween={10}
+        breakpoints={{
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 15,
+          },
+        }}
+        classNameSwiper="mySwiper mt-8"
+      >
+        {(item) => (
+          <Card
+            {...item}
+            border={false}
+            setOpen={setOpen}
+            setData={setPopupData}
+            setShowPopUpForm={setShowPopUpForm}
+          />
+        )}
+      </SliderSwip>
       {open && popupData && (
         <FullScreenImageViewPopUP
           setShowModalpopup={setOpen}
@@ -79,7 +76,7 @@ const AttractionsCamp: React.FC<MelaPackagesDataProps> = ({
         />
       )}
 
-      {showModal && <PopupForm setShowModal={setShowModal} showModal={showModal} />}
+      {showPopUpForm && <PopupForm setShowPopUpForm={setShowPopUpForm} showPopUpForm={showPopUpForm} />}
 
     </CommonSection>
   );

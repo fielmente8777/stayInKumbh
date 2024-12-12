@@ -17,7 +17,7 @@ const Location: React.FC<{
   strong?: string;
   span?: string;
 }> = ({ title, src, bold, strong, span }) => {
-  const [showModal, setShowModal] = useState(false);
+  const [showPopUpForm, setShowPopUpForm] = useState(false);
   return (
 
     <Section>
@@ -29,14 +29,14 @@ const Location: React.FC<{
         <div className="flex justify-center items-center mt-8 w-full">
           <button
             // href={"#contact"}
-            onClick={() => setShowModal(true)}
-            className="flex gap-2 px-6 capitalize bg-blue-primary hover:bg-white hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-lg py-3 font-medium border border-solid border-blue-primary bg-primary text-white"
+            onClick={() => setShowPopUpForm(true)}
+            className="flex gap-2 px-6 capitalize bg-blue-primary hover:bg-white hover:text-blue-primary hover:scale-x-110 duration-700 transition rounded-sm py-3 font-medium border border-solid border-blue-primary bg-primary text-white"
           >
             Get in touch
           </button>
         </div>
       </Container>
-      {showModal && <PopupForm setShowModal={setShowModal} showModal={showModal} />}
+      {showPopUpForm && <PopupForm setShowPopUpForm={setShowPopUpForm} showPopUpForm={showPopUpForm} />}
     </Section>
   );
 };

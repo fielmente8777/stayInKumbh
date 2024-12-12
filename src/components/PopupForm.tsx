@@ -4,21 +4,21 @@ import { useEffect, useCallback, useRef } from "react";
 import { IoClose } from "react-icons/io5";
 import Form from "./Form";
 interface PopupFormProps {
-  showModal: boolean;
-  setShowModal: React.Dispatch<React.SetStateAction<boolean>>;
+  showPopUpForm: boolean;
+  setShowPopUpForm: React.Dispatch<React.SetStateAction<boolean>>;
 }
 
-const PopupForm: React.FC<PopupFormProps> = ({ showModal, setShowModal }) => {
+const PopupForm: React.FC<PopupFormProps> = ({ showPopUpForm, setShowPopUpForm }) => {
   // const [openPopup, setOpenPopup] = useState(false);
   // const [popupMsg, setPopupMsg] = useState("");
-  // const [showModal, setShowModal] = useState(false);
+  // const [showPopUpForm, setshowPopUpForm] = useState(false);
 
   // useRef to store intervalId
   const intervalIdRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
     intervalIdRef.current = setInterval(() => {
-      setShowModal(true);
+      setShowPopUpForm(true);
       document.body.style.overflow = "hidden";
     }, 5000);
 
@@ -30,7 +30,7 @@ const PopupForm: React.FC<PopupFormProps> = ({ showModal, setShowModal }) => {
   }, []);
 
   const closeModal = useCallback(() => {
-    setShowModal(false);
+    setShowPopUpForm(false);
     document.body.style.overflow = "auto";
 
     if (intervalIdRef.current) {
@@ -41,7 +41,7 @@ const PopupForm: React.FC<PopupFormProps> = ({ showModal, setShowModal }) => {
 
   return (
     <>
-      {showModal && (
+      {showPopUpForm && (
         <section className="fixed z-50 w-full h-screen flex items-center justify-center bg-blue-primary bg-opacity-50 top-0 left-0 ">
           <div className="flex justify-center items-center w-full">
             <div className="w-full max-w-4xl max-md:px-4">
@@ -59,7 +59,7 @@ const PopupForm: React.FC<PopupFormProps> = ({ showModal, setShowModal }) => {
                   src="/images/bathing-banner.png"
                   alt="form-image"
                   fill
-                  className="object-cover rounded-lg"
+                  className="object-resize rounded-lg"
                 />
                 <div className="absolute top-0 flex lg:justify-end justify-center items-center p-5 max-md:p-3 max-md:-mt-4 right-0 w-full h-full">
                   <Form  />
