@@ -35,7 +35,7 @@ export const BannerData: BannerProps[] = [
   {
     src: "./images/bathing-banner.png",
     title:
-      `For the first time ever, experience such <b>low prices</b> for <strong>Khumb Mela!</strong>`,
+      `For the first time ever, experience such <b>low prices</b> for <strong>The mahaKhumb Mela!</strong>`,
     description:
       "Don’t miss out on this incredible opportunity to save big while embracing the spirit of Khumb Mela!",
   },
@@ -462,9 +462,9 @@ export const Facilites: MelaPackagesDataProps = {
     },
     {
       data: {
-        title: "Yagyashala",
+        title: "First Aid Tent",
       },
-      icon: <Yagyashala />,
+      icon: <FirstAidTent />,
     },
 
     {
@@ -473,18 +473,13 @@ export const Facilites: MelaPackagesDataProps = {
       },
       icon: <FreeWifi />,
     },
-    {
-      data: {
-        title: "Room Heater",
-      },
-      icon: <RoomHeater />,
-    },
-    {
-      data: {
-        title: "First Aid Tent",
-      },
-      icon: <FirstAidTent />,
-    },
+    // {
+    //   data: {
+    //     title: "Room Heater",
+    //   },
+    //   icon: <RoomHeater />,
+    // },
+    
     {
       data: {
         title: "evening ganga arti",

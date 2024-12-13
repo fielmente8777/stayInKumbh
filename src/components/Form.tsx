@@ -162,7 +162,7 @@ const Form = () => {
   return (
     <form
       onSubmit={handleSubmit}
-      className="flex flex-col gap-4 max-md:px-4 p-6 text-base rounded-lg lg:max-w-[24.875rem] w-full bg-white/70 border border-blue-primary"
+      className="flex flex-col gap-4 max-md:px-4 p-6 text-base rounded-sm lg:max-w-[24.875rem] w-full bg-white/70 border border-blue-primary"
       id="contact"
     >
       <h2 className="text-xl lg:text-[2rem]/[2.5rem] font-normal text-blue-primary">
@@ -171,7 +171,7 @@ const Form = () => {
 
       {formData.map((data, index) => (
         <div key={index} className="flex flex-col gap-1">
-          <div className="flex gap-2 text-gray-primary p-3 border bg-white border-blue-primary rounded-md">
+          <div className="flex gap-2 text-gray-primary p-3 border bg-white border-blue-primary rounded-sm">
             <label
               htmlFor={data.name}
               className={`${data.tag === "textarea" && "mt-1"}`}
@@ -206,7 +206,7 @@ const Form = () => {
 
       <button
         type="submit"
-        className="w-full text-center bg-blue-primary text-white justify-center self-center text-md px-8 py-2 font-semibold rounded-md hover:bg-white hover:text-blue-primary duration-300 active:scale-75 hover:scale-105 border border-blue-primary"
+        className="w-full text-center bg-blue-primary text-white justify-center self-center text-md px-8 py-2 font-semibold rounded-sm hover:bg-white hover:text-blue-primary duration-300 active:scale-75 hover:scale-105 border border-blue-primary"
       >
         {formRes ? "Loading...." : "Submit"}
       </button>

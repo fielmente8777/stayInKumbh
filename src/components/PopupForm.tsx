@@ -59,7 +59,7 @@ const PopupForm: React.FC<PopupFormProps> = ({ showPopUpForm, setShowPopUpForm }
                   src="/images/bathing-banner.png"
                   alt="form-image"
                   fill
-                  className="object-resize rounded-lg"
+                  className="object-resize rounded-sm"
                 />
                 <div className="absolute top-0 flex lg:justify-end justify-center items-center p-5 max-md:p-3 right-0 w-full h-full">
                   <Form  />
