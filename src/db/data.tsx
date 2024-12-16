@@ -251,7 +251,7 @@ export const MelaAccommodationData: MelaPackagesDataProps = {
       //     "These tents feature two comfortable single-beds, tasteful decor, and essential amenities to ensure a pleasant stay.",
       // },
       image: {
-        src: "/images/tent1.png",
+        src: "/images/03 DELUXE TENT BATHROOM (1).webp",
         alt: "tent",
       },
     },
@@ -284,10 +284,11 @@ export const MelaAccommodationData: MelaPackagesDataProps = {
       //     "These tents feature a comfortable queen-size bed, a seating area and modern amenities including attached washrooms, room heaters.",
       // },
       image: {
-        src: "/images/tent2.png",
+        src: "/images/04 ROYAL BEDROOM FOUR (1).webp",
         alt: "tent",
       },
     },
+
     {
       // data: {
       //   title: "Luxury Tents",
@@ -317,109 +318,59 @@ export const MelaAccommodationData: MelaPackagesDataProps = {
       //     "These tents have a plush king-size bed, a dedicated lounge area with a sofa set, express check in and check out, heated blankets and more modern amenities seamlessly integrated into every corner.",
       // },
       image: {
-        src: "/images/tent3.png",
+        src: "/images/09 - PANORAMIC VIEW 1 (1).webp",
+        alt: "tent",
+      },
+    },
+    // {
+    //   image: {
+    //     src: "/images/16F_2665.webp",
+    //     alt: "tent",
+    //   },
+    // },
+    // {
+    //   image: {
+    //     src: "/images/16F_2815.webp",
+    //     alt: "tent",
+    //   },
+    // },
+    {
+      image: {
+        src: "/images/2024-12-1.webp",
         alt: "tent",
       },
     },
     {
-      // data: {
-      //   title: "Suite Tents",
-      //   description:
-      //     "If you want to witness this Maha Kumbh Mela in Prayagraj and experience all the amenities like a TV unit, air conditioner, and room heater, then this camp is for you. It’s perfect for families with twin bedrooms, a drawing room, a changing room, and a washroom.",
-      //   popup: [
-      //     {
-      //       src: "/images/suit1.png",
-      //     },
-      //     {
-      //       src: "/images/4.png",
-      //     },
-      //     {
-      //       src: "/images/suit3.png",
-      //     },
-      //     {
-      //       src: "/images/suit4.png",
-      //     },
-      //     {
-      //       src: "/images/suit5.png",
-      //     },
-      //     {
-      //       src: "/images/suit6.png",
-      //     },
-      //   ],
-      //   subDescription:
-      //     "Each suite features a king-size bed, spacious living areas adorned with exquisite furnishings, panoramic views of the Mela's vibrant ambiance, luxurious en-suite bathrooms, personalized butler service, and bespoke dining experiences curated to your preferences.",
-      // },
       image: {
-        src: "/images/tent4.png",
+        src: "/images/DSC_0010 (1).webp",
         alt: "tent",
       },
     },
     {
-      // data: {
-      //   title: "Luxury Tents",
-      //   description:
-      //     "This is the advanced level of luxury tent where you can indulge in ultimate comfort with our luxury camps, offering opulent accommodations spanning an area of approximately 700 sq. ft to ensure a mesmerizing & lavish camping experience for you.",
-      //   popup: [
-      //     {
-      //       src: "/images/3 (1).png",
-      //     },
-      //     {
-      //       src: "/images/Luxury2.png",
-      //     },
-      //     {
-      //       src: "/images/Luxury3.png",
-      //     },
-      //     {
-      //       src: "/images/Luxury4.png",
-      //     },
-      //     {
-      //       src: "/images/Luxury5.png",
-      //     },
-      //     {
-      //       src: "/images/Luxury6.png",
-      //     },
-      //   ],
-      //   subDescription:
-      //     "These tents have a plush king-size bed, a dedicated lounge area with a sofa set, express check in and check out, heated blankets and more modern amenities seamlessly integrated into every corner.",
-      // },
       image: {
-        src: "/images/tent3.png",
+        src: "/images/DSC_0018 (1).webp",
         alt: "tent",
       },
     },
     {
-      // data: {
-      //   title: "Suite Tents",
-      //   description:
-      //     "If you want to witness this Maha Kumbh Mela in Prayagraj and experience all the amenities like a TV unit, air conditioner, and room heater, then this camp is for you. It’s perfect for families with twin bedrooms, a drawing room, a changing room, and a washroom.",
-      //   popup: [
-      //     {
-      //       src: "/images/suit1.png",
-      //     },
-      //     {
-      //       src: "/images/4.png",
-      //     },
-      //     {
-      //       src: "/images/suit3.png",
-      //     },
-      //     {
-      //       src: "/images/suit4.png",
-      //     },
-      //     {
-      //       src: "/images/suit5.png",
-      //     },
-      //     {
-      //       src: "/images/suit6.png",
-      //     },
-      //   ],
-      //   subDescription:
-      //     "Each suite features a king-size bed, spacious living areas adorned with exquisite furnishings, panoramic views of the Mela's vibrant ambiance, luxurious en-suite bathrooms, personalized butler service, and bespoke dining experiences curated to your preferences.",
-      // },
       image: {
-        src: "/images/tent4.png",
+        src: "/images/Image2024-12-11.webp",
         alt: "tent",
       },
     },
+    {
+      image: {
+        src: "/images/SwissTents-800x533 (1).webp",
+        alt: "tent",
+      },
+    },
+    {
+      image: {
+        src: "/images/WhatsApp Image 2024-12-11 at 12.23.07 PM.webp",
+        alt: "tent",
+      },
+    },
+
   ],
 };
 export const Facilites: MelaPackagesDataProps = {
@@ -479,7 +430,7 @@ export const Facilites: MelaPackagesDataProps = {
     //   },
     //   icon: <RoomHeater />,
     // },
-    
+
     {
       data: {
         title: "evening ganga arti",

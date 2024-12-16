@@ -6,7 +6,7 @@ function Whatsapp() {
   return (
     <div className="fixed bottom-10 lg:right-3 right-4 z-20 cursor-pointer ">
       <Link
-        href="https://wa.me/+917998888851?text=Hello"
+        href="https://wa.me/+917737375490?text=Hello"
         target="_blank"
         rel="noreferrer"
         className="w-12 h-12 rounded-full flex items-center justify-center bg-green-500 hover:bg-green-600 transition-all hover:shadow-2xl"

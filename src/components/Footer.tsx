@@ -30,17 +30,16 @@ const Footer = () => {
                       <span className="mt-1">
                         <OutLineLocation />
                       </span>
-                      <Link
-                        href="#"
+                      <span
+                        // href="https://maps.app.goo.gl/qT3EF64bfz3kGGu18"
                         // target="_blank"
                         className="hover:text-black-primary text-blue-primary capitalize"
                       >
-                        <b>Head Office:</b> Plot No. S-258 Basement Greater
-                        Kailash 1 New Delhi.
-                      </Link>
+                        <b>Office:</b> 108, Coffic co working space, Kings Road, Nirman Nagar, Jaipur, Pin code: 302019
+                      </span>
                     </span>
                   </li>
-                  <li className="ps-6">
+                  {/* <li className="ps-6">
                     <Link
                       href="#"
                       // target="_blank"
@@ -49,7 +48,7 @@ const Footer = () => {
                       <b>Branch Office:</b> Plot 42A, Umed Club Road, Jodhpur,
                       Rajasthan
                     </Link>
-                  </li>
+                  </li> */}
 
 
                 </ul>
@@ -60,21 +59,20 @@ const Footer = () => {
                     <span className="flex items-center gap-2">
                       <OutLineCall />
                       <Link
-                        href="tel:+917062272888"
+                        href="tel:+917737375490"
                         // target="_blank"
                         className="hover:text-black-primary text-blue-primary"
                       >
-                        +91 7062272888
-                      </Link>{" "}
-                      / {" "}
+                        +91 7737375490
+                      </Link>
                     </span>
 
-                    <Link
+                    {/* <Link
                       className="hover:text-black-primary text-blue-primary max-md:ps-8"
                       href="tel:+917998888851"
                     >
                       +91 7998888851
-                    </Link>
+                    </Link> */}
                   </li>
                   <li className="flex max-md:flex-col lg:items-center text-blue-primary text-wrap">
                     <span className="flex items-center gap-2">
